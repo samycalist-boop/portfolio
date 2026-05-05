@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio de Samy Mansouri — étudiant en BUT Génie Électrique et Informatique Industrielle à l'IUT de Troyes. Compétences techniques, projets SAE, matières et CV." />
+  <meta name="color-scheme" content="light dark" />
+  <title>Samy Mansouri — Portfolio GEII</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>S</text></svg>" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#top" class="logo" aria-label="Accueil">SM<span>.</span></a>
+    <nav>
+      <a href="#ac">Apprentissages</a>
+      <a href="#tech">Techniques</a>
+      <a href="#matieres">Matières</a>
+      <a href="#sae">SAE</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" aria-label="Changer de thème" title="Thème clair / sombre">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <p class="eyebrow">Étudiant — BUT Génie Électrique &amp; Informatique Industrielle</p>
+        <h1>Samy Mansouri<span class="dot">.</span></h1>
+        <p class="tagline">
+          Première année à l'IUT de Troyes. À la recherche d'un <strong>stage en électrique
+          ou en informatique industrielle</strong> à partir de <strong>janvier 2027</strong>.
+          Mon objectif : intégrer une école d'ingénieur pour devenir ingénieur en électronique.
+        </p>
+        <div class="cta">
+          <a href="#tech" class="btn btn-primary">Voir mes compétences</a>
+          <a href="images/cv.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Télécharger le CV (PDF)</a>
+        </div>
+        <ul class="hero-meta">
+          <li><span aria-hidden="true">📍</span> Bréviandes (Aube), Grand Est</li>
+          <li><span aria-hidden="true">🎓</span> IUT de Troyes — BUT GEII</li>
+          <li><span aria-hidden="true">🚗</span> Permis B avec véhicule</li>
+          <li><span aria-hidden="true">✉</span> <a href="mailto:samy.mansouri@etudiant.univ-reims.fr">samy.mansouri@etudiant.univ-reims.fr</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- APPRENTISSAGES CRITIQUES -->
+    <section id="ac" class="reveal section-feature">
+      <div class="section-head">
+        <p class="kicker">Référentiel BUT GEII</p>
+        <h2>Apprentissages critiques</h2>
+        <p class="lead">
+          Mes compétences sont structurées autour de deux blocs : <strong>Concevoir</strong>
+          et <strong>Vérifier</strong>. Chaque apprentissage critique est validé par des
+          projets concrets — cliquez sur les badges pour accéder au projet correspondant.
+        </p>
+      </div>
+
+      <div class="comp-grid">
+        <article class="comp-card">
+          <div class="comp-card-head">
+            <span class="comp-num">01</span>
+            <h3>Concevoir</h3>
+            <p>Analyser, prototyper et documenter une solution technique.</p>
+          </div>
+          <ul class="ac-list">
+            <li id="ac-11-01">
+              <span class="ac-code">AC 11.01</span>
+              <h4>Produire une analyse fonctionnelle d'un système simple</h4>
+              <div class="ac-tags">
+                <a href="#sae-regulateur" class="ac-tag">SAE Régulateur de température</a>
+              </div>
+            </li>
+            <li id="ac-11-02">
+              <span class="ac-code">AC 11.02</span>
+              <h4>Réaliser un prototype matériel et/ou logiciel</h4>
+              <div class="ac-tags">
+                <a href="#sae-shield" class="ac-tag">SAE Shield Nano</a>
+                <a href="#sae-multimetre" class="ac-tag">SAE Multimètre</a>
+                <a href="#sae-regulateur" class="ac-tag">SAE Régulateur</a>
+                <a href="#mat-electronique" class="ac-tag">TP Électronique</a>
+                <a href="#mat-informatique" class="ac-tag">TP Informatique</a>
+              </div>
+            </li>
+            <li id="ac-11-03">
+              <span class="ac-code">AC 11.03</span>
+              <h4>Rédiger un dossier de fabrication à partir d'un dossier de conception</h4>
+              <div class="ac-tags">
+                <a href="#sae-regulateur" class="ac-tag">SAE Régulateur de température</a>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+        <article class="comp-card">
+          <div class="comp-card-head">
+            <span class="comp-num">02</span>
+            <h3>Vérifier</h3>
+            <p>Tester, diagnostiquer et décrire un système.</p>
+          </div>
+          <ul class="ac-list">
+            <li id="ac-12-01">
+              <span class="ac-code">AC 12.01</span>
+              <h4>Appliquer une procédure d'essais</h4>
+              <div class="ac-tags">
+                <a href="#sae-shield" class="ac-tag">SAE Shield Nano</a>
+                <a href="#sae-multimetre" class="ac-tag">SAE Multimètre</a>
+                <a href="#sae-regulateur" class="ac-tag">SAE Régulateur</a>
+                <a href="#mat-electronique" class="ac-tag">TP Électronique</a>
+                <a href="#mat-informatique" class="ac-tag">TP Informatique</a>
+              </div>
+            </li>
+            <li id="ac-12-02">
+              <span class="ac-code">AC 12.02</span>
+              <h4>Identifier un dysfonctionnement</h4>
+              <div class="ac-tags">
+                <a href="#mat-electronique" class="ac-tag">TP Électronique</a>
+                <a href="#mat-informatique" class="ac-tag">TP Informatique</a>
+              </div>
+            </li>
+            <li id="ac-12-03">
+              <span class="ac-code">AC 12.03</span>
+              <h4>Décrire un dysfonctionnement</h4>
+              <div class="ac-tags">
+                <a href="#mat-electronique" class="ac-tag">TP Électronique</a>
+              </div>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- COMPÉTENCES TECHNIQUES (CV) -->
+    <section id="tech" class="reveal">
+      <div class="section-head">
+        <p class="kicker">Compétences techniques</p>
+        <h2>Ce que je sais faire</h2>
+        <p class="lead">
+          Compétences acquises en BUT GEII, mobilisées dans mes SAE et travaux pratiques.
+        </p>
+      </div>
+
+      <div class="tech-grid">
+        <article class="tech-card">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Développement embarqué</h3>
+          <ul class="tag-cloud">
+            <li>C</li><li>C++</li><li>Programmation orientée objet</li>
+          </ul>
+        </article>
+
+        <article class="tech-card">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+          </div>
+          <h3>Microcontrôleurs &amp; plateformes</h3>
+          <ul class="tag-cloud">
+            <li>Arduino</li><li>ATmega</li>
+          </ul>
+        </article>
+
+        <article class="tech-card">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l3-9 4 18 3-9h6"/></svg>
+          </div>
+          <h3>Électronique</h3>
+          <ul class="tag-cloud">
+            <li>Conception de cartes</li>
+            <li>Routage sur KiCad</li>
+            <li>Soudure CMS &amp; traversante</li>
+          </ul>
+        </article>
+
+        <article class="tech-card">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 17l4-6 4 4 5-7"/></svg>
+          </div>
+          <h3>FPGA, simulation &amp; laboratoire</h3>
+          <ul class="tag-cloud">
+            <li>MATLAB</li><li>LTspice</li>
+            <li>Oscilloscope</li><li>Générateur BF</li>
+            <li>VAT (vérification d'absence de tension)</li>
+          </ul>
+        </article>
+
+        <article class="tech-card">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+          </div>
+          <h3>Électrotechnique</h3>
+          <ul class="tag-cloud">
+            <li>Câblage et analyse d'armoires électriques</li>
+            <li>Étude des disjoncteurs différentiels</li>
+            <li>Habilitation électrique</li>
+          </ul>
+        </article>
+
+        <article class="tech-card">
+          <div class="tech-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3>Langues</h3>
+          <ul class="tag-cloud">
+            <li>Anglais — B1</li>
+            <li>Espagnol — B2</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- MATIÈRES BUT GEII -->
+    <section id="matieres" class="reveal">
+      <div class="section-head">
+        <p class="kicker">Formation</p>
+        <h2>Les matières du BUT GEII</h2>
+        <p class="lead">
+          Six grands domaines structurent la première année : électronique, informatique,
+          mathématiques, énergie, automatisme, et matières transversales.
+        </p>
+      </div>
+
+      <div class="mat-grid">
+        <article class="mat-card" id="mat-electronique">
+          <div class="mat-img"><img src="images/photo_electronique.jpg" alt="Travaux pratiques d'électronique" loading="lazy" /></div>
+          <div class="mat-body">
+            <h3>Électronique</h3>
+            <p>
+              Étude des composants et circuits, manipulation d'appareils de mesure en TP.
+              Trois volets : cours magistraux (théorie), TD (exercices d'application),
+              et TP (câblage et mesures). Manipulation de composants, réalisation de
+              montages, utilisation d'oscilloscopes et procédures d'essai.
+            </p>
+            <div class="ac-tags">
+              <a href="#ac-11-02" class="ac-tag">AC 11.02</a>
+              <a href="#ac-12-01" class="ac-tag">AC 12.01</a>
+              <a href="#ac-12-02" class="ac-tag">AC 12.02</a>
+              <a href="#ac-12-03" class="ac-tag">AC 12.03</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="mat-card" id="mat-informatique">
+          <div class="mat-img"><img src="images/tp_informatique.jpg" alt="Shield Arduino Nano utilisé pour les TP d'informatique" loading="lazy" /></div>
+          <div class="mat-body">
+            <h3>Informatique</h3>
+            <p>
+              Programmation en C++ approfondie en TD : fonctions, boucles, structures.
+              En TP, programmation d'Arduino Nano : capteurs, LEDs, boutons. Apprentissage
+              du débogage à travers de nombreux dysfonctionnements identifiés et corrigés.
+            </p>
+            <div class="ac-tags">
+              <a href="#ac-11-02" class="ac-tag">AC 11.02</a>
+              <a href="#ac-12-01" class="ac-tag">AC 12.01</a>
+              <a href="#ac-12-02" class="ac-tag">AC 12.02</a>
+            </div>
+            <details class="code-toggle">
+              <summary>Voir un programme test du Shield Nano</summary>
+              <pre><code>/*
+ * Test du fonctionnement des BP et Leds
+ */
+unsigned char oldPush = 255;
+
+void setup() {
+  DDRD = 0b00100000;
+  DDRB = 0b00100000;
+  Serial.begin(9600);
+  Serial.println(PIND &amp; 0b00001100);
+}
+
+void loop() {
+  if ((PIND &amp; 0b00001100) != oldPush) {
+    // Si les deux BP ne sont pas appuyés, on fait clignoter les LEDs
+    if ((PIND &amp; 0b00000100) &amp;&amp; (PIND &amp; 0b00001000)) {
+      while ((PIND &amp; 0b00000100) &amp;&amp; (PIND &amp; 0b00001000)) {
+        PORTD |=  0b00100000;
+        PORTB &amp;= ~0b00100000;
+        delay(250);
+        PORTD &amp;= ~0b00100000;
+        PORTB |=  0b00100000;
+        delay(250);
+      }
+    }
+    // BP1 → LED 1
+    if (!(PIND &amp; 0b00000100)) PORTD |=  0b00100000;
+    else                       PORTD &amp;= ~0b00100000;
+    // BP2 → LED 2
+    if (!(PIND &amp; 0b00001000)) PORTB |=  0b00000001;
+    else                       PORTB &amp;= ~0b00100000;
+    delay(1);
+    oldPush = PIND &amp; 0b00001100;
+    Serial.println(PIND &amp; 0b00001100);
+  }
+}</code></pre>
+            </details>
+          </div>
+        </article>
+
+        <article class="mat-card" id="mat-mathematique">
+          <div class="mat-body mat-body-full">
+            <h3>Mathématique</h3>
+            <p>
+              Théorie et application des concepts mathématiques, méthodes de résolution
+              de problèmes, et utilisation d'outils tels que MATLAB, Excel et LTspice.
+              Deux volets : cours magistraux (théorie) et travaux dirigés (résolution
+              d'exercices). Les concepts sont appliqués dans des contextes spécifiques au GEII.
+            </p>
+            <div class="ac-tags">
+              <span class="ac-tag-static">MATLAB</span>
+              <span class="ac-tag-static">LTspice</span>
+              <span class="ac-tag-static">Excel</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="mat-card" id="mat-energie">
+          <div class="mat-img"><img src="images/tp_energie.jpg" alt="Câblage tableau de commande d'un moteur" loading="lazy" /></div>
+          <div class="mat-body">
+            <h3>Énergie</h3>
+            <p>
+              Principes énergétiques, normes de sécurité en électricité et compréhension
+              de schémas électriques complexes. Trois volets : CM, TD, et TP de mesures
+              et câblage. Réalisation pratique : <em>câblage d'un tableau de commande
+              de moteur</em>.
+            </p>
+            <div class="ac-tags">
+              <span class="ac-tag-static">Câblage armoires</span>
+              <span class="ac-tag-static">Habilitation électrique</span>
+              <span class="ac-tag-static">VAT</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="mat-card mat-card-wide" id="mat-automatisme">
+          <div class="mat-body mat-body-full">
+            <h3>Automatisme</h3>
+            <p>
+              Étude des systèmes automatisés industriels : théorie en CM, exercices de
+              câblage et programmation en TD, et programmation d'automates en TP.
+              Pratique de la programmation en <strong>langage Ladder</strong> et câblage
+              de systèmes autonomes.
+            </p>
+            <div class="mat-img-row">
+              <a href="images/tp_automatisme_1.jpg" target="_blank" rel="noopener"><img src="images/tp_automatisme_1.jpg" alt="TP Automatisme — vue 1" loading="lazy" /></a>
+              <a href="images/tp_automatisme_2.jpg" target="_blank" rel="noopener"><img src="images/tp_automatisme_2.jpg" alt="TP Automatisme — vue 2" loading="lazy" /></a>
+            </div>
+            <div class="ac-tags">
+              <span class="ac-tag-static">Langage Ladder</span>
+              <span class="ac-tag-static">Programmation d'automates</span>
+              <span class="ac-tag-static">Câblage</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="mat-card" id="mat-autres">
+          <div class="mat-body mat-body-full">
+            <h3>Autres matières</h3>
+            <p>
+              Le BUT GEII inclut des matières transversales essentielles :
+              <strong>Culture &amp; Communication</strong> (expression écrite et orale),
+              <strong>Vie d'entreprise</strong> (préparation au monde professionnel)
+              et <strong>Anglais technique</strong> pour évoluer dans un environnement
+              international.
+            </p>
+            <div class="ac-tags">
+              <span class="ac-tag-static">Communication</span>
+              <span class="ac-tag-static">Vie d'entreprise</span>
+              <span class="ac-tag-static">Anglais technique</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SAE -->
+    <section id="sae" class="reveal">
+      <div class="section-head">
+        <p class="kicker">Projets — SAE Première année</p>
+        <h2>Situations d'Apprentissage et d'Évaluation</h2>
+        <p class="lead">Les projets concrets où j'ai mis en pratique les apprentissages critiques.</p>
+      </div>
+
+      <!-- SAE Shield Arduino Nano -->
+      <article class="project featured" id="sae-shield">
+        <div class="project-text">
+          <p class="tag">SAE — Shield Arduino Nano</p>
+          <h3>Shield Arduino Nano</h3>
+          <p>
+            Réalisation complète d'un shield Arduino Nano : soudure du PCB,
+            tests des composants et validation du fonctionnement.
+          </p>
+
+          <h4 class="sub">Objectifs</h4>
+          <ul class="bullets">
+            <li>Réaliser les soudures des composants électroniques sur le PCB</li>
+            <li>S'assurer du bon fonctionnement du shield</li>
+            <li>Tester différents programmes pour valider chaque composant</li>
+          </ul>
+
+          <h4 class="sub">Étapes de réalisation</h4>
+          <div class="steps">
+            <div class="step">
+              <span class="step-num">1</span>
+              <div>
+                <h5>Mise en place des CMS</h5>
+                <p>Organisation des composants de surface sur le PCB, passage au four à refusion pour souder l'ensemble de manière homogène. Soudure manuelle des composants traversants.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step-num">2</span>
+              <div>
+                <h5>Vérification des soudures</h5>
+                <p>Inspection avec le professeur pour valider la propreté et la qualité des soudures.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step-num">3</span>
+              <div>
+                <h5>Tests fonctionnels</h5>
+                <p>Téléversement de programmes pour vérifier le bon fonctionnement de chaque composant : diodes, CTN, potentiomètre, etc.</p>
+              </div>
+            </div>
+          </div>
+
+          <h4 class="sub">Compétences travaillées</h4>
+          <div class="ac-tags">
+            <a href="#ac-11-02" class="ac-tag">AC 11.02 — Prototype</a>
+            <a href="#ac-12-01" class="ac-tag">AC 12.01 — Procédure d'essais</a>
+          </div>
+        </div>
+
+        <div class="project-gallery">
+          <a href="images/sae_shield_1.jpg" target="_blank" rel="noopener">
+            <img src="images/sae_shield_1.jpg" alt="Shield Arduino Nano — vue 1" loading="lazy" />
+          </a>
+          <a href="images/sae_shield_2.jpg" target="_blank" rel="noopener">
+            <img src="images/sae_shield_2.jpg" alt="Shield Arduino Nano — vue 2" loading="lazy" />
+          </a>
+        </div>
+      </article>
+
+      <!-- SAE Multimètre -->
+      <article class="project featured reverse" id="sae-multimetre">
+        <div class="project-text">
+          <p class="tag">SAE — Multimètre</p>
+          <h3>Multimètre</h3>
+          <p>
+            Conception complète d'un multimètre : réflexion théorique, routage du PCB
+            sur KiCad, soudure et programmation du microcontrôleur Arduino Nano avec
+            multiplexage d'affichage.
+          </p>
+
+          <h4 class="sub">Objectifs</h4>
+          <ul class="bullets">
+            <li>Réflexion théorique et calculs sur le fonctionnement du multimètre</li>
+            <li>Conception du routage du PCB</li>
+            <li>Soudure des composants</li>
+            <li>Programmation du microcontrôleur</li>
+            <li>Multiplexage de l'afficheur 4 digits</li>
+            <li>Voltmètre avec calibrage automatique</li>
+            <li>Ampèremètre</li>
+            <li>Ohmmètre avec calibrage automatique</li>
+          </ul>
+
+          <h4 class="sub">Réalisation du PCB</h4>
+          <p>
+            Première journée : étude théorique et choix des composants. Création du PCB
+            et design des pistes sur <strong>KiCad</strong>. Deuxième journée : premières
+            soudures puis tests pour vérifier l'intégrité des soudures et des composants.
+          </p>
+
+          <h4 class="sub">Programmation</h4>
+          <p>
+            Troisième journée : programmation complète du microcontrôleur (Arduino Nano).
+            Mise en place du multiplexage pour afficher les valeurs sur l'afficheur 4 digits.
+            Sélection du mode (Voltmètre / Ampèremètre / Ohmmètre) via un bouton, avec
+            système de calibrage automatique pour adapter la précision aux valeurs mesurées.
+          </p>
+
+          <h4 class="sub">Compétences travaillées</h4>
+          <div class="ac-tags">
+            <a href="#ac-11-02" class="ac-tag">AC 11.02 — Prototype</a>
+            <a href="#ac-12-01" class="ac-tag">AC 12.01 — Procédure d'essais</a>
+          </div>
+        </div>
+
+        <div class="project-gallery">
+          <a href="images/multimetre_1.jpg" target="_blank" rel="noopener">
+            <img src="images/multimetre_1.jpg" alt="Multimètre — vue 1" loading="lazy" />
+          </a>
+          <a href="images/multimetre_2.jpg" target="_blank" rel="noopener">
+            <img src="images/multimetre_2.jpg" alt="Multimètre — vue 2" loading="lazy" />
+          </a>
+          <a href="images/multimetre_3.jpg" target="_blank" rel="noopener">
+            <img src="images/multimetre_3.jpg" alt="Multimètre — vue 3" loading="lazy" />
+          </a>
+        </div>
+      </article>
+
+      <!-- SAE Régulateur -->
+      <article class="project featured stacked" id="sae-regulateur">
+        <div class="project-text">
+          <p class="tag">SAE — Régulateur de température</p>
+          <h3>Régulateur de température</h3>
+          <p>
+            Projet le plus complet de la première année : analyse fonctionnelle complète,
+            conception et soudure du prototype sur plaque pastillée, et rédaction d'un
+            dossier de fabrication détaillé.
+          </p>
+
+          <h4 class="sub">Démarche</h4>
+          <ul class="bullets">
+            <li><strong>Analyse fonctionnelle :</strong> décomposition de toutes les étapes et fonctions en schéma fonctionnel</li>
+            <li><strong>Conception :</strong> schémas et prototypes du régulateur</li>
+            <li><strong>Réalisation :</strong> soudure sur plaque pastillée</li>
+            <li><strong>Documentation :</strong> rédaction d'un compte rendu de chaque fonction réalisée à partir du cahier des charges</li>
+            <li><strong>Validation :</strong> procédure d'essai après chaque étape pour vérifier le bon fonctionnement</li>
+          </ul>
+
+          <h4 class="sub">Compétences travaillées</h4>
+          <div class="ac-tags">
+            <a href="#ac-11-01" class="ac-tag">AC 11.01 — Analyse fonctionnelle</a>
+            <a href="#ac-11-02" class="ac-tag">AC 11.02 — Prototype</a>
+            <a href="#ac-11-03" class="ac-tag">AC 11.03 — Dossier de fabrication</a>
+            <a href="#ac-12-01" class="ac-tag">AC 12.01 — Procédure d'essais</a>
+          </div>
+
+          <div class="cv-actions">
+            <a href="images/rapport_regulateur.pdf" target="_blank" rel="noopener" class="btn btn-primary">Ouvrir le rapport (PDF)</a>
+            <a href="images/rapport_regulateur.pdf" download class="btn btn-ghost">Télécharger</a>
+          </div>
+        </div>
+
+        <div class="pdf-frame pdf-frame-inline">
+          <embed src="images/rapport_regulateur.pdf#view=FitH" type="application/pdf" />
+        </div>
+      </article>
+    </section>
+
+    <!-- PARCOURS -->
+    <section id="parcours" class="reveal">
+      <div class="section-head">
+        <p class="kicker">Parcours</p>
+        <h2>Formation &amp; expérience</h2>
+      </div>
+
+      <div class="timeline-grid">
+        <div>
+          <h3 class="timeline-title">Formation</h3>
+          <ol class="timeline">
+            <li>
+              <span class="dot-tl"></span>
+              <p class="time">2025 — En cours</p>
+              <h4>BUT Génie Électrique &amp; Informatique Industrielle</h4>
+              <p class="place">IUT de Troyes — Université de Reims Champagne-Ardenne</p>
+              <p>
+                Formation pluridisciplinaire en trois ans : électronique, automatique,
+                programmation orientée objet, réseaux industriels (TCP/IP, Modbus, CAN),
+                traitement numérique du signal, maintenance, physique appliquée.
+              </p>
+            </li>
+            <li>
+              <span class="dot-tl"></span>
+              <p class="time">2020 — 2023</p>
+              <h4>Baccalauréat général</h4>
+              <p class="place">Lycée Chrestiens de Troyes</p>
+              <p>Spécialités : Mathématiques, Numérique et Sciences Informatiques.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div>
+          <h3 class="timeline-title">Expérience professionnelle</h3>
+          <ol class="timeline">
+            <li>
+              <span class="dot-tl"></span>
+              <p class="time">Septembre 2024 — En cours</p>
+              <h4>Employé polyvalent — Intermarché</h4>
+              <p class="place">Triangle Intérim · Saint-Julien-les-Villas (10800)</p>
+              <ul class="bullets">
+                <li>Tenue de caisse</li>
+                <li>Mise en rayon, réapprovisionnement et entretien des rayons</li>
+                <li>Passage des commandes et gestion des inventaires</li>
+                <li>Retrait et enregistrement des colis</li>
+                <li>Formation des nouveaux caissiers</li>
+              </ul>
+            </li>
+            <li>
+              <span class="dot-tl"></span>
+              <p class="time">Mai 2024 — Septembre 2024</p>
+              <h4>Employé polyvalent — LIDL</h4>
+              <p class="place">Troyes (10000)</p>
+              <p>CDD durant l'été 2024.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- CV -->
+    <section id="cv" class="reveal">
+      <div class="section-head">
+        <p class="kicker">Curriculum Vitae</p>
+        <h2>Mon CV</h2>
+        <p class="lead">CV consultable en ligne ou téléchargeable au format PDF.</p>
+      </div>
+      <div class="cv-actions">
+        <a href="images/cv.pdf" target="_blank" rel="noopener" class="btn btn-primary">Ouvrir le PDF</a>
+        <a href="images/cv.pdf" download class="btn btn-ghost">Télécharger</a>
+      </div>
+      <div class="pdf-frame">
+        <embed src="images/cv.pdf#view=FitH" type="application/pdf" />
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="reveal">
+      <div class="section-head">
+        <p class="kicker">Contact</p>
+        <h2>Travaillons ensemble</h2>
+        <p class="lead">Stage à partir de janvier 2027, alternance, ou simple échange — n'hésitez pas à me contacter.</p>
+      </div>
+
+      <div class="contact-grid">
+        <a href="mailto:samy.mansouri@etudiant.univ-reims.fr" class="contact-card">
+          <span class="ico" aria-hidden="true">✉</span>
+          <strong>Email</strong>
+          <span>samy.mansouri@etudiant.univ-reims.fr</span>
+        </a>
+        <a href="tel:+33781479206" class="contact-card">
+          <span class="ico" aria-hidden="true">📞</span>
+          <strong>Téléphone</strong>
+          <span>07 81 47 92 06</span>
+        </a>
+        <a href="https://www.linkedin.com/in/samy-mansouri" target="_blank" rel="noopener" class="contact-card">
+          <span class="ico" aria-hidden="true">in</span>
+          <strong>LinkedIn</strong>
+          <span>linkedin.com/in/samy-mansouri</span>
+        </a>
+        <div class="contact-card">
+          <span class="ico" aria-hidden="true">📍</span>
+          <strong>Localisation</strong>
+          <span>Bréviandes (Aube) — Grand Est, France</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <small>© <span id="year"></span> Samy Mansouri — Portfolio personnel.</small>
+  </footer>
+
+  <a href="#top" id="back-to-top" aria-label="Retour en haut" title="Retour en haut">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
