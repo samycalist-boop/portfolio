@@ -1,11 +1,14 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Portfolio de Samy Mansouri — étudiant en BUT Génie Électrique et Informatique Industrielle à l'IUT de Troyes. Compétences techniques, projets SAE, matières et CV." />
-  <meta name="color-scheme" content="light dark" />
+  <meta name="color-scheme" content="dark" />
   <title>Samy Mansouri — Portfolio GEII</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>S</text></svg>" />
 </head>
@@ -21,9 +24,6 @@
       <a href="#cv">CV</a>
       <a href="#contact">Contact</a>
     </nav>
-    <button id="theme-toggle" aria-label="Changer de thème" title="Thème clair / sombre">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-    </button>
   </header>
 
   <main>
@@ -75,6 +75,9 @@
               <h4>Produire une analyse fonctionnelle d'un système simple</h4>
               <div class="ac-tags">
                 <a href="#sae-regulateur" class="ac-tag">SAE Régulateur de température</a>
+                <a href="#sae-robot" class="ac-tag">SAE Robot suiveur de ligne</a>
+                <a href="#sae-automatisme" class="ac-tag">SAE Automatisme MPO</a>
+                <a href="#sae-energie" class="ac-tag">SAE Armoire électrique</a>
               </div>
             </li>
             <li id="ac-11-02">
@@ -86,6 +89,8 @@
                 <a href="#sae-regulateur" class="ac-tag">SAE Régulateur</a>
                 <a href="#mat-electronique" class="ac-tag">TP Électronique</a>
                 <a href="#mat-informatique" class="ac-tag">TP Informatique</a>
+                <a href="#sae-robot" class="ac-tag">SAE Robot suiveur de ligne</a>
+                <a href="#sae-automatisme" class="ac-tag">SAE Automatisme MPO</a>
               </div>
             </li>
             <li id="ac-11-03">
@@ -93,6 +98,8 @@
               <h4>Rédiger un dossier de fabrication à partir d'un dossier de conception</h4>
               <div class="ac-tags">
                 <a href="#sae-regulateur" class="ac-tag">SAE Régulateur de température</a>
+                <a href="#sae-robot" class="ac-tag">SAE Robot suiveur de ligne</a>
+                <a href="#sae-automatisme" class="ac-tag">SAE Automatisme MPO</a>
               </div>
             </li>
           </ul>
@@ -114,6 +121,9 @@
                 <a href="#sae-regulateur" class="ac-tag">SAE Régulateur</a>
                 <a href="#mat-electronique" class="ac-tag">TP Électronique</a>
                 <a href="#mat-informatique" class="ac-tag">TP Informatique</a>
+                <a href="#sae-robot" class="ac-tag">SAE Robot suiveur de ligne</a>
+                <a href="#sae-automatisme" class="ac-tag">SAE Automatisme MPO</a>
+                <a href="#sae-energie" class="ac-tag">SAE Armoire électrique</a>
               </div>
             </li>
             <li id="ac-12-02">
@@ -122,6 +132,8 @@
               <div class="ac-tags">
                 <a href="#mat-electronique" class="ac-tag">TP Électronique</a>
                 <a href="#mat-informatique" class="ac-tag">TP Informatique</a>
+                <a href="#sae-robot" class="ac-tag">SAE Robot suiveur de ligne</a>
+                <a href="#sae-automatisme" class="ac-tag">SAE Automatisme MPO</a>
               </div>
             </li>
             <li id="ac-12-03">
@@ -129,6 +141,8 @@
               <h4>Décrire un dysfonctionnement</h4>
               <div class="ac-tags">
                 <a href="#mat-electronique" class="ac-tag">TP Électronique</a>
+                <a href="#sae-robot" class="ac-tag">SAE Robot suiveur de ligne</a>
+                <a href="#sae-automatisme" class="ac-tag">SAE Automatisme MPO</a>
               </div>
             </li>
           </ul>
@@ -338,8 +352,12 @@ void loop() {
           </div>
         </article>
 
-        <article class="mat-card mat-card-wide" id="mat-automatisme">
-          <div class="mat-body mat-body-full">
+        <article class="mat-card" id="mat-automatisme">
+          <div class="mat-img mat-img-split">
+            <a href="images/tp_automatisme_1.jpg" target="_blank" rel="noopener"><img src="images/tp_automatisme_1.jpg" alt="TP Automatisme — vue 1" loading="lazy" /></a>
+            <a href="images/tp_automatisme_2.jpg" target="_blank" rel="noopener"><img src="images/tp_automatisme_2.jpg" alt="TP Automatisme — vue 2" loading="lazy" /></a>
+          </div>
+          <div class="mat-body">
             <h3>Automatisme</h3>
             <p>
               Étude des systèmes automatisés industriels : théorie en CM, exercices de
@@ -347,10 +365,6 @@ void loop() {
               Pratique de la programmation en <strong>langage Ladder</strong> et câblage
               de systèmes autonomes.
             </p>
-            <div class="mat-img-row">
-              <a href="images/tp_automatisme_1.jpg" target="_blank" rel="noopener"><img src="images/tp_automatisme_1.jpg" alt="TP Automatisme — vue 1" loading="lazy" /></a>
-              <a href="images/tp_automatisme_2.jpg" target="_blank" rel="noopener"><img src="images/tp_automatisme_2.jpg" alt="TP Automatisme — vue 2" loading="lazy" /></a>
-            </div>
             <div class="ac-tags">
               <span class="ac-tag-static">Langage Ladder</span>
               <span class="ac-tag-static">Programmation d'automates</span>
@@ -540,6 +554,140 @@ void loop() {
 
         <div class="pdf-frame pdf-frame-inline">
           <embed src="images/rapport_regulateur.pdf#view=FitH" type="application/pdf" />
+        </div>
+      </article>
+
+      <!-- SAE Robot Suiveur de Ligne -->
+      <article class="project featured reverse" id="sae-robot">
+        <div class="project-text">
+          <p class="tag">SAE — Robot Suiveur de Ligne</p>
+          <h3>Robot Suiveur de Ligne</h3>
+          <p>
+            Projet réalisé sur <strong>3 semaines en groupe de 3</strong> (avec Enzo Sam Seng
+            et Abdou Ramanou) : concevoir un robot capable de suivre une ligne au sol à l'aide
+            de différents capteurs. Nous nous sommes réparti les tâches, chacun prenant en
+            charge un type de capteur en particulier.
+          </p>
+
+          <h4 class="sub">Suivi de ligne — capteurs CNY70</h4>
+          <ul class="bullets">
+            <li><strong>Principe :</strong> réflexion d'une lumière infrarouge — surface claire = forte réflexion, ligne noire = faible → distinction blanc / noir.</li>
+            <li><strong>4 capteurs CNY70</strong> pour le suivi, lus en analogique (1024 sur du noir, 0 sur du blanc, via deux résistances).</li>
+            <li>Lecture simultanée des 4 pins → prise de mesure très rapide et correction de trajectoire fluide.</li>
+          </ul>
+
+          <h4 class="sub">Détection de marque</h4>
+          <ul class="bullets">
+            <li><strong>2 capteurs CNY70</strong> supplémentaires détectent les marques latérales.</li>
+            <li>Selon le circuit, ces marques déclenchent des instructions spécifiques pour le robot.</li>
+          </ul>
+
+          <h4 class="sub">Compétences travaillées</h4>
+          <div class="ac-tags">
+            <a href="#ac-11-01" class="ac-tag">AC 11.01 — Analyse fonctionnelle</a>
+            <a href="#ac-11-02" class="ac-tag">AC 11.02 — Prototype</a>
+            <a href="#ac-11-03" class="ac-tag">AC 11.03 — Dossier de fabrication</a>
+            <a href="#ac-12-01" class="ac-tag">AC 12.01 — Procédure d'essais</a>
+            <a href="#ac-12-02" class="ac-tag">AC 12.02 — Identifier un dysfonctionnement</a>
+            <a href="#ac-12-03" class="ac-tag">AC 12.03 — Décrire un dysfonctionnement</a>
+          </div>
+        </div>
+
+        <div class="project-gallery">
+          <figure class="shot">
+            <a href="images/cny70.jpg" target="_blank" rel="noopener">
+              <img src="images/cny70.jpg" alt="Capteur CNY70 utilisé pour le suivi de ligne" loading="lazy" />
+            </a>
+            <figcaption>Capteur CNY70 — détection infrarouge de la ligne</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- SAE Automatisme — Chaîne de production -->
+      <article class="project featured" id="sae-automatisme">
+        <div class="project-text">
+          <p class="tag">SAE — Automatisme &amp; Chaîne de production</p>
+          <h3>Station de traitements multiples avec four (MPO)</h3>
+          <p>
+            Projet réalisé <strong>en binôme</strong> avec Arda Acar : programmer la maquette
+            industrielle <strong>MPO</strong> comme une véritable machine de production, autour
+            d'un <strong>GPN (Grafcet de Production Normal)</strong>.
+          </p>
+
+          <h4 class="sub">Les Grafcet réalisés</h4>
+          <ul class="bullets">
+            <li><strong>GPN :</strong> cuisson au four → sciage → évacuation par la bande transporteuse.</li>
+            <li><strong>Initialisation :</strong> évacue les pièces restantes et remet la machine en position de référence.</li>
+            <li><strong>Conduite :</strong> sur « Départ cycle », lance le GPN en boucle jusqu'à l'arrêt en fin de cycle.</li>
+            <li><strong>Arrêt d'urgence :</strong> stoppe immédiatement toutes les actions et réinitialise les Grafcet.</li>
+          </ul>
+
+          <h4 class="sub">Compétences travaillées</h4>
+          <div class="ac-tags">
+            <a href="#ac-11-01" class="ac-tag">AC 11.01 — Analyse fonctionnelle</a>
+            <a href="#ac-11-02" class="ac-tag">AC 11.02 — Prototype</a>
+            <a href="#ac-11-03" class="ac-tag">AC 11.03 — Dossier de fabrication</a>
+            <a href="#ac-12-01" class="ac-tag">AC 12.01 — Procédure d'essais</a>
+            <a href="#ac-12-02" class="ac-tag">AC 12.02 — Identifier un dysfonctionnement</a>
+            <a href="#ac-12-03" class="ac-tag">AC 12.03 — Décrire un dysfonctionnement</a>
+          </div>
+        </div>
+
+        <div class="project-gallery cols-2">
+          <figure class="shot">
+            <a href="images/IMG_0445.png" target="_blank" rel="noopener">
+              <img src="images/IMG_0445.png" alt="Maquette MPO — station de traitements multiples avec four, scie et bande transporteuse" loading="lazy" />
+            </a>
+            <figcaption>Maquette MPO — four, scie et bande transporteuse</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="images/IMG_0446.png" target="_blank" rel="noopener">
+              <img src="images/IMG_0446.png" alt="Écran de supervision Schneider Harmony (IHM) de la maquette MPO" loading="lazy" />
+            </a>
+            <figcaption>Supervision Schneider Harmony (IHM)</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- SAE Énergie — Armoire électrique -->
+      <article class="project featured reverse" id="sae-energie">
+        <div class="project-text">
+          <p class="tag">SAE — Énergie &amp; Armoire électrique</p>
+          <h3>Câblage d'une armoire électrique</h3>
+          <p>
+            Projet réalisé <strong>en binôme</strong> avec Arda Acar : câblage d'une armoire
+            électrique, tests et analyse des composants, vérification des sorties automate et
+            tests de continuité, à partir de l'analyse du schéma fourni.
+          </p>
+
+          <h4 class="sub">Analyse du fonctionnement</h4>
+          <ul class="bullets">
+            <li><strong>Protection :</strong> sectionneur de consignation + disjoncteurs magnétothermiques (commande et prise 230 V).</li>
+            <li><strong>Partie opérative :</strong> disjoncteur triphasé réglable → contacteur (bobine) → double contacteur avec inverseur de sens moteur.</li>
+            <li><strong>Commande :</strong> câblage d'après les schémas reliant les sorties automate aux capteurs et actionneurs.</li>
+          </ul>
+
+          <h4 class="sub">Consignation &amp; sécurité</h4>
+          <ul class="bullets">
+            <li><strong>Consignation</strong> de l'armoire (sectionneur coupé puis verrouillé) avant chaque intervention.</li>
+            <li><strong>VAT</strong> (vérification d'absence de tension) : un bip confirme la connexion des bornes.</li>
+            <li><strong>EPI :</strong> tapis isolant, gants, sous-gants, casque et visière.</li>
+          </ul>
+
+          <h4 class="sub">Compétences travaillées</h4>
+          <div class="ac-tags">
+            <a href="#ac-11-01" class="ac-tag">AC 11.01 — Analyse fonctionnelle</a>
+            <a href="#ac-12-01" class="ac-tag">AC 12.01 — Procédure d'essais</a>
+          </div>
+        </div>
+
+        <div class="project-gallery">
+          <figure class="shot">
+            <a href="images/IMG_20241002_131930.jpg" target="_blank" rel="noopener">
+              <img src="images/IMG_20241002_131930.jpg" alt="Armoire électrique câblée — disjoncteurs, contacteurs et borniers" loading="lazy" />
+            </a>
+            <figcaption>Armoire électrique câblée — disjoncteurs, contacteurs et borniers</figcaption>
+          </figure>
         </div>
       </article>
     </section>
